@@ -11,4 +11,8 @@ Here i practice my c programmes
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2235-add-two-integers](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/2235-add-two-integers/) | Easy |
 <!---LeetCode Topics End-->
