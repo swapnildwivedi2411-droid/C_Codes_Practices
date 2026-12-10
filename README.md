@@ -7,6 +7,7 @@ Here i practice my c programmes
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Dynamic Programming
@@ -35,4 +36,16 @@ Here i practice my c programmes
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1672-richest-customer-wealth/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 <!---LeetCode Topics End-->
