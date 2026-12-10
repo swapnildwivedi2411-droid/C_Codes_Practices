@@ -15,4 +15,5 @@ Here i practice my c programmes
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2235-add-two-integers](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/2235-add-two-integers/) | Easy |
+| [2469-convert-the-temperature](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/2469-convert-the-temperature/) | Easy |
 <!---LeetCode Topics End-->
