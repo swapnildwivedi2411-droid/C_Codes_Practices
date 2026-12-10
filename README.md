@@ -14,6 +14,15 @@ Here i practice my c programmes
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/0412-fizz-buzz/) | Easy |
 | [2235-add-two-integers](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/2469-convert-the-temperature/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/0412-fizz-buzz/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
