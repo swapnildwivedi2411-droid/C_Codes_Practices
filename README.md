@@ -8,6 +8,7 @@ Here i practice my c programmes
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1672-richest-customer-wealth](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,4 +31,8 @@ Here i practice my c programmes
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1672-richest-customer-wealth/) | Easy |
 <!---LeetCode Topics End-->
