@@ -7,6 +7,7 @@ Here i practice my c programmes
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -25,4 +26,8 @@ Here i practice my c programmes
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/0412-fizz-buzz/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/swapnildwivedi2411-droid/C_Codes_Practices/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
